@@ -1,0 +1,9 @@
+project: savantenvs/glbinding
+target: meta_value_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/meta_value_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/meta_value_fuzzer
+    libfuzzer: true
+    timeout: 5
